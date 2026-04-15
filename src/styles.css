@@ -1,0 +1,593 @@
+body{
+    margin: 0%;
+    height: 100%;
+    width: 100%;
+    font-size: large;
+    text-align: center;
+}
+
+#mainContainer{
+    display: grid;
+    grid-template-rows: repeat(1, 0.3fr) repeat(1, 3fr) repeat(1, 0.3fr);
+    white-space: pre-wrap;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#headerContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0px 20px 0px 20px;
+    background-color: #f4f5f7;
+    border-bottom: 1px solid #909399;
+}
+
+#appName{
+    color: #1f2937;
+    font-size: xxx-large;
+    font-weight: bolder;
+}
+
+/* #newProjectBTNDiv{
+    margin: none;
+    padding: 0px;
+} */
+
+#newProjectBTN{
+    width: 250px;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    font-size: larger;
+    color: white;
+    background-color: #3b82f6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#projectContainer{
+    display: grid;
+    grid-template-columns: repeat(1, 1.2fr) repeat(1, 1fr) repeat(1, 1.8fr) repeat(1, 1.2fr);
+    /* background-color: blue; */
+    color: #1f2937;
+}
+
+#projectListDiv{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: x-large;
+    font-weight: bolder;
+    align-self: flex-start;
+}
+
+#projectSectionDiv{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+#projectSectionDefault, #projectSectionOthers{
+    display: flex;
+    flex-direction: column;
+    margin: 5%;
+    gap: 30px;
+    width: 90%;
+}
+
+#projectSectionCreateBTNDiv{
+    width: 99%;
+}
+
+.createProjectBTNDiv{
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.createProjectBTN{
+    width: 90%;
+    height: 40px;
+    font-size: large;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    background-color: dodgerblue;
+}
+
+.defaultProjectDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: bolder;
+    width: 100%;
+    height: 80px;
+    padding: 15px;
+    border-top: 2px solid #bec2cc;
+    border-bottom: 2px solid #bec2cc;
+    box-shadow: 2px 2px 1px 1px #909399;
+    border-radius: 10px;
+    box-sizing: border-box;
+    
+    /* background-color: #f4f5f7; */
+}
+
+.projectNameBigDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: whitesmoke;
+    width: 100%;
+    padding: 5px 0px 5px 0px;
+    border-left: 10px solid #bec2cc;
+    border-radius: 10px;
+    box-shadow: 2px 2px 1px 1px #909399;
+    box-sizing: border-box;
+}
+
+.projectNameDiv{
+    width: 90%;
+    margin: 5%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    border: 1px solid #bec2cc;
+    color: #1f2937;
+    font-weight: bolder;
+    padding: 10px 10px 10px 10px;
+    /* height: 30px; */
+    box-sizing: border-box;
+}
+
+.projectNameDivDeleteBTN{
+    width: 70%;
+    height: 30px;
+    font-size: large;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    background-color: firebrick;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#todoSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #f4f5f7;
+    margin: 0%;
+    box-sizing: border-box;
+    border-right: 1px solid #909399;
+}
+
+#todoListDiv{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: x-large;
+    font-weight: bolder;
+    align-self: flex-start;
+}
+
+.todoBigDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    padding: 10px;
+    margin: 5%;
+    gap: 20px;
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.todoDefaultDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 70px;
+    padding: 10px;
+    margin: 5%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    border: 1px solid #bec2cc;
+}
+
+.todoDiv{
+    width: 100%;
+    padding: 10px;
+    margin: 5%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    border: 1px solid #bec2cc;
+}
+
+.todoDivBTN{
+    width: 50%;
+    height: 30px;
+    font-size: small;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    background-color: firebrick;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#todoDetailSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #f4f5f7;
+    margin: 0%;
+    padding: 0px 10px 0px 10px;
+    box-sizing: border-box;
+    border-right: 1px solid #909399;
+}
+
+#todoDetailTitleDiv{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: x-large;
+    font-weight: bolder;
+    align-self: flex-start;
+}
+
+#todoDetailDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5%;
+    gap: 20px;
+    border-radius: 10px;
+    border-left: 20px solid #bec2cc;
+    border-right: 20px solid #bec2cc;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+#title,
+#description,
+#priority,
+#dueDate{
+    margin: 5% 0% 0% 0%;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#formSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #f4f5f7;
+    margin: 0%;
+    box-sizing: border-box;
+    border-right: 1px solid #909399;
+}
+
+#actionsForms{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: x-large;
+    font-weight: bolder;
+    align-self: flex-start;
+}
+
+#formSectionInnerDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin: 10% 5% 10% 5%;
+    padding: 30px 0px 30px 0px;
+    box-shadow: 1px 1px 1px 1px #909399;
+    background-color: #ffffff;
+}
+
+#formSectionInnerDiv input{
+    text-align: center;
+    font-size: larger;
+    outline: none;
+    margin: 0%;
+    width: 90%;
+    height: 40px;
+    border: 1px solid #909399;
+    border-radius: 10px;
+}
+
+#formSectionInnerDiv textarea{
+    text-align: center;
+    font-size: larger;
+    outline: none;
+    margin: 0%;
+    width: 90%;
+    height: 80px;
+    border: 1px solid #909399;
+    border-radius: 10px;
+}
+
+#formSectionInnerDiv select{
+    text-align: center;
+    font-size: larger;
+    outline: none;
+    margin: 0%;
+    width: 90%;
+    height: 40px;
+    border: 1px solid #909399;
+    border-radius: 10px;
+}
+
+#formSectionInnerDiv button{
+    width: 90%;
+    height: 40px;
+    color: white;
+    font-size: larger;
+    border: none;
+    border-radius: 10px;
+    background-color: #10b981;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#footerContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    font-size: smaller;
+    padding: 10px;
+    background-color: #bec2cc;
+    border-top: 1px solid #909399;
+}
